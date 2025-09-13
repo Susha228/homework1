@@ -6,11 +6,11 @@ function Layout() {
     return (
         <div className='container'>
             <div className="layout">
-                <NavLink to={'/cats'}>
-                    <button className='cats-button'>Cats</button>
+                <NavLink to={'/cats'} className={({ isActive }) => isActive ? 'active-button cats-button' : 'cats-button'}>
+                    Cats
                 </NavLink>
-                <NavLink to={'/dogs'}>
-                    <button className='dogs-button'>Dogs</button>
+                <NavLink to={'/dogs'} className={({ isActive }) => isActive ? 'active-button dogs-button' : 'dogs-button'}>
+                    Dogs
                 </NavLink>
             </div>
             <Outlet />
