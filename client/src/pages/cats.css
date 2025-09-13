@@ -1,0 +1,33 @@
+.cats {
+    width: 75%;
+    height: 95%;
+    background-color: gray;
+    border: solid black;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cats-h1 {
+    color: white;
+    font-size: 45px;
+}
+
+.cats-ul{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow-y: auto;
+}
+
+.cat{
+    list-style: none;
+    color: white;
+    font-size: 25px;
+    margin-top: 25px;
+    border: solid white;
+    border-radius: 15px;
+    width: 90%;
+    text-align: center;
+}

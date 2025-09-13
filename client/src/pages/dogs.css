@@ -1,0 +1,33 @@
+.dogs{
+    width: 75%;
+    height: 95%;
+    background-color: gray;
+    border: solid black;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.dogs-h1{
+    color: white;
+    font-size: 45px;
+}
+
+.dogs-ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow-y: auto;
+}
+
+.dog {
+    list-style: none;
+    color: white;
+    font-size: 25px;
+    margin-top: 25px;
+    border: solid white;
+    border-radius: 15px;
+    width: 90%;
+    text-align: center;
+}
